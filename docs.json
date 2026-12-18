@@ -25,6 +25,7 @@
       {
         "group": "Topics",
         "pages": [
+          "topics/automotive",
           "topics/beauty-grooming",
           "topics/health-wellness",
           "topics/home-services",
